@@ -1,0 +1,40 @@
+VCDS Auto-Scan — SYNTHETIC DEMO (not a real vehicle)
+Chassis Type: 1K (Volkswagen Golf/Jetta)
+Mileage: 214000km
+------------------------------------------------------------
+Address 01: Engine
+2 Faults Found:
+16686 - Cylinder 2 Misfire Detected
+            P0302 - 000 - Intermittent
+            Freeze Frame:
+                Fault Priority: 2
+                Fault Frequency: 4
+                RPM: 840 /min
+00532 - Supply Voltage B+
+            002 - Lower Limit Exceeded - Intermittent
+            Freeze Frame:
+                Fault Priority: 3
+                Voltage: 10.4 V
+------------------------------------------------------------
+Address 03: ABS Brakes
+1 Fault Found:
+00532 - Supply Voltage B+
+            002 - Lower Limit Exceeded - Intermittent
+            Freeze Frame:
+                Fault Priority: 3
+                Voltage: 10.5 V
+------------------------------------------------------------
+Address 08: Auto HVAC
+No fault code found.
+------------------------------------------------------------
+Address 15: Airbags
+1 Fault Found:
+01218 - Side Airbag Igniter; Front Passenger Side (N200)
+            001 - Upper Limit Exceeded - Intermittent
+            Freeze Frame:
+                Fault Priority: 2
+------------------------------------------------------------
+Address 19: CAN Gateway
+1 Fault Found:
+01314 - Engine Control Module
+            004 - No Signal/Communication - Intermittent

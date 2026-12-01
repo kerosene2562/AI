@@ -1,0 +1,21 @@
+test_api_contract (test_engine.IntegrationTests.test_api_contract) ... ok
+test_fallback_label (test_engine.IntegrationTests.test_fallback_label) ... ok
+test_incomplete_report_retried (test_engine.IntegrationTests.test_incomplete_report_retried) ... ok
+test_invalid_id (test_engine.IntegrationTests.test_invalid_id) ... ok
+test_model_not_installed (test_engine.IntegrationTests.test_model_not_installed) ... ok
+test_no_fake_fallback (test_engine.IntegrationTests.test_no_fake_fallback) ... ok
+test_clear (test_engine.ParserTests.test_clear) ... ok
+test_comparison (test_engine.ParserTests.test_comparison) ... ok
+test_demo (test_engine.ParserTests.test_demo) ... ok
+test_different_vin (test_engine.ParserTests.test_different_vin) ... ok
+test_missing_module (test_engine.ParserTests.test_missing_module) ... ok
+test_redaction (test_engine.ParserTests.test_redaction) ... ok
+test_russian (test_engine.ParserTests.test_russian) ... ok
+test_uds (test_engine.ParserTests.test_uds) ... ok
+test_unknown (test_engine.ParserTests.test_unknown) ... ok
+test_unknown_module (test_engine.ParserTests.test_unknown_module) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.006s
+
+OK
